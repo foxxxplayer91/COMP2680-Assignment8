@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Assignment 8</title>
+
+    <!-- ------------ Optional Styling ------------->
+    <style>
+      body {
+        background-color: lightblue;
+        font-family: Arial;
+      }
+
+      button:hover {
+        background-color: rgb(238, 238, 245);
+        color: lightblue;
+      }
+
+      .borderBox {
+        border: 1px solid green;
+        border-radius: 10px;
+        padding: 10px;
+        margin-bottom: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ------------------ Task 1 ------------------- -->
+
+    <section class="borderBox" id="variables"></section>
+
+    <!-- ------------------ Task 2 ------------------- -->
+
+    <section class="borderBox">
+      <div id="greeting"></div>
+    </section>
+
+    <!-- ------------------ Task 3 ------------------- -->
+
+    <section class="borderBox">
+      Enter two numbers to find their sum:
+      <input id="number1" type="number" />
+      <input id="number2" type="number" />
+      <button onclick="sumNumber()">Add Numbers</button>
+      <p id="sumResult"></p>
+    </section>
+
+    <!-- ------------------ Task 4 ------------------- -->
+
+    <section class="borderBox">
+      <h2 id="mainHeading">Welcome!</h2>
+      <p class="info">JavaScript makes web pages dynamic.</p>
+      <button id="changeBtn" onclick="changeContent()">Change Content</button>
+    </section>
+
+    <!-- ------------------ Task 5 ------------------- -->
+
+    <section class="borderBox">
+      <div id="studentInfo"></div>
+    </section>
+
+    <!-- ------------------ Task 6 ------------------- -->
+
+    <section class="borderBox">
+      <div id="datetime"></div>
+
+      <div id="mathResults"></div>
+    </section>
+
+    <script src="assignment8.js"></script>
+  </body>
+</html>
